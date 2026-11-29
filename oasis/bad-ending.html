@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#050b07">
+  <meta name="description" content="绿洲 · 坏结局">
+  <title>坏结局 · 你失败了 — 绿洲</title>
+  <link rel="icon" href="img/oasis-rings.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bad-ending.css?v=2">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main class="incident">
+    <header class="incident-top">
+      <div class="brand">
+        <img src="img/oasis-rings.svg" alt="" aria-hidden="true">
+        <span>OASIS / INCIDENT REPORT</span>
+      </div>
+      <span class="node">OASIS / INTERNAL</span>
+    </header>
+
+    <section class="incident-main">
+      <div class="code-wrap" aria-hidden="true">
+        <span class="code">0417</span>
+        <span class="code-shadow">0417</span>
+      </div>
+
+      <div class="copy">
+        <p class="eyebrow">BAD END 01 / 0417</p>
+        <h1>你失败了。</h1>
+
+        <div class="narrative">
+          <p class="first">此世界将会彻底进入灵异时代。</p>
+
+          <p>诡域与现实之间的那层帷幕被彻底撕开，从陵安大学旧址开始，诡域将会沿着每一条街道蔓延。电话听筒里只剩电流声，镜子里的人会先你一步眨眼，深夜的电梯停靠在每一层，门开后是一片漆黑。</p>
+
+          <p>雪夜将会在诡器的污染下成为下一任渊主。</p>
+
+          <p>她不再是那个在操场雪地里牵着陈夏散步、黑发落满雪花的女孩。她的名字会从所有档案里一寸一寸褪去，取而代之的，是渊底的回响。二月二十三日，她的眼睛会最后一次出现在你手机屏幕的反光里。</p>
+
+          <p>你想起纸条上那五行诗，想起那句“旧照斑驳指绿洲”。绿洲仍然在线，只是从现在起，登录页上的每一个字，都在注视你。</p>
+
+          <p>七名警察的失踪档案将被并案归档。调查组在报告的最后一页，用红笔写下同一句话：</p>
+        </div>
+
+        <blockquote class="last-words">不要回头看。</blockquote>
+      </div>
+    </section>
+
+    <section class="terminal" aria-label="事故日志">
+      <div class="terminal-bar">
+        <span>INCIDENT LOG</span>
+        <span>2029.01.23 / 04:17</span>
+      </div>
+      <div class="lines">
+        <p><span class="prompt">&gt;</span> ACCESS CODE <b>0417</b> ACCEPTED</p>
+        <p class="warn"><span class="prompt">&gt;</span> VEIL INTEGRITY: <b>0%</b></p>
+        <p><span class="prompt">&gt;</span> BOUNDARY NODE: <b class="lost">LOST</b></p>
+        <p><span class="prompt">&gt;</span> NEW LORD: <b>XUEYE</b></p>
+        <p><span class="prompt">&gt;</span> OASIS PROTOCOL: <b class="lost">FAILED</b></p>
+        <p class="dim"><span class="prompt">&gt;</span> 所有档案正在重新归档。</p>
+        <p class="dim"><span class="prompt">&gt;</span> 它已经在看。</p>
+      </div>
+    </section>
+
+    <section class="aftermath" aria-label="坏结局尾声">
+      <p class="turn">可你还是回头了。</p>
+      <p class="whisper">身后有人贴在你耳边，轻声说：<strong>“我看见你了。”</strong></p>
+    </section>
+
+    <footer class="incident-foot">
+      <div class="stamp" aria-label="坏结局">
+        BAD END
+        <span>0417</span>
+      </div>
+      <div class="recover">
+        <p>如果你还在这里，说明门还没有完全关上。</p>
+        <a href="index.html" id="retry-link">重新输入准入码</a>
+      </div>
+    </footer>
+
+    <p class="footer-meta">OASIS ANOMALY AFFAIRS ADMINISTRATION // INCIDENT 0417 // BUILD 0.1</p>
+  </main>
+
+  <script>
+    document.getElementById("retry-link").addEventListener("click", function () {
+      try { sessionStorage.removeItem("oasis_access_v1"); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

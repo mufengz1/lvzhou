@@ -1,0 +1,434 @@
+/* 陵安大学失踪事件调查通报 · 文章页 */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.post-main {
+  padding: 38px 0 56px;
+}
+
+.post-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 22px;
+  color: #748699;
+  font-size: 12px;
+}
+
+.post-breadcrumb a:hover {
+  color: var(--blue);
+}
+
+.post-breadcrumb span {
+  color: #b6c3cf;
+}
+
+.post-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 286px;
+  gap: 34px;
+  align-items: start;
+}
+
+.post-article {
+  min-width: 0;
+  padding: 42px 48px 40px;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(8, 42, 72, .04);
+}
+
+.post-kicker {
+  margin: 0 0 12px;
+  color: var(--blue);
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: .2em;
+}
+
+.post-header {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.post-header h1 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: .02em;
+}
+
+.post-meta {
+  margin: 18px 0 0;
+  color: #6c7f91;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.post-meta span {
+  color: #9aabb9;
+}
+
+.post-body {
+  padding-top: 24px;
+  color: #2b3a47;
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.post-lead {
+  margin: 0 0 26px;
+  padding: 16px 18px;
+  background: #f4f8fb;
+  border-left: 3px solid var(--blue);
+  color: #3d5365;
+  font-size: 15px;
+}
+
+.post-body h2 {
+  margin: 30px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5ebf1;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+
+.post-body p {
+  margin: 0 0 14px;
+}
+
+.post-body strong {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.post-body blockquote {
+  margin: 26px 0;
+  padding: 18px 22px;
+  background: #082a48;
+  color: #e8f0f5;
+  border-left: 4px solid #b78b4b;
+}
+
+.post-body blockquote p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  letter-spacing: .05em;
+}
+
+.case-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  margin: 30px 0;
+  border: 1px solid #cbd9e5;
+  background: #f6f9fc;
+}
+
+.case-box > div {
+  padding: 14px 16px;
+  border-right: 1px solid #dbe5ee;
+}
+
+.case-box > div:last-child {
+  border-right: 0;
+}
+
+.case-box span {
+  display: block;
+  margin-bottom: 4px;
+  color: #748699;
+  font-size: 11px;
+  letter-spacing: .06em;
+}
+
+.case-box strong {
+  color: var(--navy);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+.post-attachments {
+  margin-top: 30px;
+  padding: 18px 20px;
+  border: 1px dashed #c9d7e3;
+  background: #fafcfe;
+}
+
+.post-attachments h2 {
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  font-size: 18px;
+}
+
+.post-attachments ol {
+  margin: 0;
+  padding-left: 22px;
+  color: #526779;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.post-sign {
+  margin-top: 34px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+  color: #526779;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.post-sign p {
+  margin: 0;
+}
+
+.post-aside {
+  position: sticky;
+  top: 22px;
+  display: grid;
+  gap: 16px;
+}
+
+.aside-card {
+  padding: 22px 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.aside-kicker {
+  margin: 0 0 14px;
+  color: var(--blue);
+  font-size: 10px;
+  letter-spacing: .16em;
+}
+
+.aside-card dl {
+  margin: 0;
+}
+
+.aside-card dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #edf1f5;
+  font-size: 12px;
+}
+
+.aside-card dl > div:last-child {
+  border-bottom: 0;
+}
+
+.aside-card dt {
+  color: #8393a2;
+}
+
+.aside-card dd {
+  margin: 0;
+  color: var(--navy);
+  text-align: right;
+}
+
+.aside-note p:last-child {
+  margin: 0;
+  color: #5c7183;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.aside-back {
+  display: block;
+  padding: 12px 14px;
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  font-size: 13px;
+}
+
+.aside-back:hover {
+  background: var(--blue);
+}
+
+@media (max-width: 980px) {
+  .post-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .post-aside {
+    position: static;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .aside-back {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .post-main {
+    padding: 22px 0 36px;
+  }
+
+  .post-article {
+    padding: 26px 20px 28px;
+  }
+
+  .post-header h1 {
+    font-size: 28px;
+    line-height: 1.4;
+  }
+
+  .post-body {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .post-body h2 {
+    font-size: 21px;
+  }
+
+  .post-body blockquote {
+    padding: 15px 17px;
+  }
+
+  .post-body blockquote p {
+    font-size: 16px;
+  }
+
+  .case-box {
+    grid-template-columns: 1fr;
+  }
+
+  .case-box > div {
+    border-right: 0;
+    border-bottom: 1px solid #dbe5ee;
+  }
+
+  .case-box > div:last-child {
+    border-bottom: 0;
+  }
+
+  .post-aside {
+    grid-template-columns: 1fr;
+  }
+
+  .post-sign {
+    text-align: left;
+  }
+}
+
+/* 文章末尾的加入绿洲入口 */
+.join-oasis {
+  width: min(100%, 430px);
+  margin: 48px 0 0 auto;
+  padding: 24px 26px 22px;
+  border: 1px solid rgba(22, 83, 63, .42);
+  border-top: 4px solid #176b46;
+  background: linear-gradient(145deg, #f7fbf6, #edf5ec);
+  box-shadow: 0 16px 40px rgba(8, 45, 29, .08);
+}
+
+.join-kicker {
+  margin: 0 0 10px;
+  color: #176b46;
+  font-size: 10px;
+  letter-spacing: .18em;
+}
+
+.join-oasis h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #0b3d2b;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+.join-copy {
+  margin: 11px 0 17px;
+  color: #4a6257;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.join-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.join-row input {
+  min-width: 0;
+  height: 43px;
+  padding: 0 12px;
+  border: 1px solid #a9bcaf;
+  background: #fff;
+  color: #102f22;
+  font: inherit;
+  font-size: 15px;
+  letter-spacing: .12em;
+  outline: none;
+}
+
+.join-row input:focus {
+  border-color: #176b46;
+  box-shadow: 0 0 0 3px rgba(23, 107, 70, .1);
+}
+
+.join-row button {
+  height: 43px;
+  padding: 0 17px;
+  border: 1px solid #0d4c33;
+  background: #0d4c33;
+  color: #f4fbf5;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.join-row button:hover { background: #176b46; }
+
+.join-error {
+  margin: 10px 0 0;
+  color: #9b2d2d;
+  font-size: 12px;
+}
+
+.join-error[hidden] { display: none; }
+
+@media (max-width: 520px) {
+  .join-oasis {
+    width: 100%;
+    margin-top: 32px;
+    padding: 20px 18px 18px;
+  }
+
+  .join-row {
+    grid-template-columns: 1fr;
+  }
+
+  .join-row button { width: 100%; }
+}

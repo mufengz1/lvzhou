@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0d3f2b">
+  <meta name="description" content="绿洲 · 国家异常事务管理署内部信息门户">
+  <title>绿洲 · OASIS</title>
+  <link rel="icon" href="img/oasis-rings.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="preload" as="image" href="img/bad-jumpscare.jpg">
+  <script>
+    try {
+      if (sessionStorage.getItem("oasis_access_v2") === "1") {
+        document.documentElement.classList.add("is-unlocked");
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- 准入页 -->
+  <div class="gate" id="gate">
+    <div class="gate-meta">
+      <span>OASIS / RESTRICTED PORTAL</span>
+      <span>INTERNAL ARCHIVE</span>
+    </div>
+
+    <div class="gate-card">
+      <img class="gate-mark" src="img/oasis-mark-360.png" alt="绿洲标志：两个交叠的圆环，下方写着绿洲 OASIS">
+      <p class="eyebrow">NATIONAL ANOMALY ADMINISTRATION</p>
+      <h1>绿洲</h1>
+      <p class="gate-en">O A S I S</p>
+      <p class="gate-sub">异常事务管理署 · 内部信息门户</p>
+
+      <form id="gate-form" novalidate>
+        <label for="code">准入码</label>
+        <div class="code-row">
+          <input
+            id="code"
+            name="code"
+            type="password"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            maxlength="4"
+            placeholder="••••"
+            autocomplete="off"
+            aria-describedby="gate-error"
+          >
+          <button class="btn btn-solid" type="submit">进入</button>
+        </div>
+      </form>
+
+      <p class="gate-error" id="gate-error" role="alert"></p>
+      <p class="gate-note">仅限已登记人员。访问行为将被记录。</p>
+    </div>
+
+    <div class="gate-foot">
+      <span>OASIS / INTERNAL</span>
+      <span>ACCESS LOG ENABLED</span>
+    </div>
+  </div>
+
+  <!-- 门户 -->
+  <div class="portal" id="portal" aria-hidden="true">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#top" aria-label="回到首页">
+          <img src="img/oasis-rings.svg" alt="">
+          <span class="brand-text">
+            <strong>绿洲</strong>
+            <small>OASIS</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="主导航">
+          <a href="#notices">通告</a>
+          <a href="#archives">查找档案</a>
+        </nav>
+
+        <div class="userbox">
+          <span class="top-date" id="site-date">2029年1月23日</span>
+          <span class="user-dot" aria-hidden="true"></span>
+          <span class="user-label">来访者 · 未登记</span>
+          <button class="linkbtn" id="logout" type="button">退出</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">OASIS / SITUATION ROOM</p>
+          <h1>绿洲</h1>
+          <p class="lede">
+            在灵异复苏后，由国家层面重新组合的唯一官方异能者管理机构，前身追溯于 1974 年 6 月 11 日成立的归墟小队。对外是“应急救援与灾害防控”部门，对内是管理诡域、异能者、怨渊会相关事件的核心权力机构。
+          </p>
+        </div>
+
+        <aside class="status" aria-label="机构状态">
+          <p class="panel-label">机构状态 / STATUS</p>
+          <div class="status-main">
+            <span class="pulse" aria-hidden="true"></span>
+            <strong>运行中</strong>
+          </div>
+
+          <dl class="status-grid">
+            <div><dt>对外身份</dt><dd>应急救援与灾害防控</dd></div>
+            <div><dt>对内身份</dt><dd>异常事务管理</dd></div>
+            <div><dt>公开通告</dt><dd>03</dd></div>
+            <div><dt>最高领导人</dt><dd>江镇国</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <div class="ticker" aria-label="滚动通告">
+        <span class="ticker-label">LIVE</span>
+        <span class="ticker-text">2028.07.13 灵异时代于2028年7月13日彻底结束 · 公告归档</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-text">2028.06 江镇国与渊主战斗死亡 · 讣告</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-text">2026.11.30 灵异时代彻底降临</span>
+      </div>
+
+      <section class="section" id="notices">
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <h2>公开通告</h2>
+          <span class="section-note">DISCLOSABLE</span>
+        </div>
+        <div class="notice-list" id="notice-list"></div>
+      </section>
+
+      <section class="section" id="archives">
+        <div class="section-head">
+          <span class="section-index">02</span>
+          <h2>查找档案</h2>
+          <span class="section-note">SEARCHABLE</span>
+        </div>
+
+        <div class="archive-toolbar">
+          <label class="search" for="archive-search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="archive-search" type="search" placeholder="输入关键词检索档案" autocomplete="off">
+          </label>
+          <p class="archive-hint">本档案库仅向在册人员开放。</p>
+        </div>
+
+        <div class="archive-denied" id="archive-denied" hidden>
+          <div class="denied-top">
+            <span class="denied-code">403</span>
+            <span class="denied-label">ACCESS DENIED / 权限不足</span>
+          </div>
+          <h3>当前席位没有查阅档案的权限。</h3>
+          <p>你以“访客”身份接入。所有档案检索请求均被拒绝，本次访问已被记录。</p>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="img/oasis-rings.svg" alt="">
+          <div>
+            <strong>绿洲异常事务管理署</strong>
+            <p>OASIS ANOMALY AFFAIRS ADMINISTRATION</p>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <p>INTERNAL ARCHIVE / RESTRICTED</p>
+          <p>本页为内部预览版本 · BUILD 0.4</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 档案弹窗 -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <p class="doc-id" id="modal-id"></p>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button class="iconbtn" type="button" data-close-modal aria-label="关闭档案">×</button>
+      </div>
+      <div class="doc-meta" id="modal-meta"></div>
+      <div class="doc-body" id="modal-body"></div>
+      <p class="doc-foot">本档案经过脱敏处理。未列出的部分不存在，或不应存在。</p>
+    </div>
+  </div>
+
+  <!-- 终局 -->
+  <div class="ending" id="ending-screen" role="dialog" aria-modal="true" aria-label="最终档案" hidden>
+    <div class="ending-panel">
+      <div class="ending-head">
+        <span>OASIS / FINAL ARCHIVE</span>
+        <button class="iconbtn iconbtn-light" id="close-ending" type="button" aria-label="关闭最终档案">×</button>
+      </div>
+
+      <div class="terminal" id="terminal"></div>
+
+      <div class="ending-choices" id="ending-choices" hidden>
+        <button class="choice" type="button" data-choice="lamp">成为灯</button>
+        <button class="choice" type="button" data-choice="door">成为门</button>
+        <button class="choice" type="button" data-choice="refuse">拒绝</button>
+        <button class="choice choice-quiet" type="button" data-choice="back">重新选择</button>
+      </div>
+
+      <div class="ending-result" id="ending-result" hidden></div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript">本门户需要启用 JavaScript 才能完成准入验证。</div>
+  </noscript>
+
+  <script src="app.js?v=11"></script>
+</body>
+</html>
