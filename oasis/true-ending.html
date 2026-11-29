@@ -6,9 +6,9 @@
   <meta name="description" content="绿洲真结局：归墟之后。加入绿洲，与官方及卧底管理员 E 一起围剿怨渊会。">
   <title>真结局 · 归墟之后 — 绿洲</title>
   <link rel="icon" href="img/oasis-rings.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="true-ending.css?v=6">
+  <link rel="stylesheet" href="true-ending.css?v=7">
 </head>
-<body class="credits-body">
+<body class="credits-body is-audio-gated">
   <div class="credits-grid" aria-hidden="true"></div>
 
   <header class="credits-hud">
@@ -125,7 +125,17 @@
 
   <p class="credits-audio-hint" id="audio-hint">点击「播放片尾音乐」开启声音</p>
 
-  <audio id="ending-music" src="audio/ending.mp3" preload="auto"></audio>
-  <script src="true-ending.js?v=7"></script>
+  <section class="audio-gate" id="audio-gate" role="dialog" aria-modal="true" aria-labelledby="audio-gate-title" hidden>
+    <div class="audio-gate-inner">
+      <p class="credit-kicker">OASIS / FINAL ARCHIVE</p>
+      <h2 id="audio-gate-title">归墟之后</h2>
+      <p class="audio-gate-copy">浏览器阻止了自动播放。<br>点击进入，音乐与片尾同时开始。</p>
+      <button class="audio-gate-start" id="audio-gate-start" type="button">进入片尾</button>
+      <p class="audio-gate-error" id="audio-gate-error" role="alert" hidden></p>
+    </div>
+  </section>
+
+  <audio id="ending-music" src="audio/ending.mp3" preload="auto" autoplay></audio>
+  <script src="true-ending.js?v=9"></script>
 </body>
 </html>

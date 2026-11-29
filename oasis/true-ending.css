@@ -605,3 +605,82 @@ body.is-ended .credits-audio-hint { display: none; }
 
   .credits-end-inner { animation: none; }
 }
+
+/* 浏览器阻止自动播放时的进入闸门：点一下即开始片尾和音乐。 */
+body.is-audio-gated { overflow: hidden; }
+
+body.is-audio-gated .credits-track { animation-play-state: paused; }
+
+.audio-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(19, 75, 52, 0.5), transparent 62%),
+    rgba(2, 12, 8, 0.94);
+  backdrop-filter: blur(12px);
+}
+
+.audio-gate[hidden] { display: none; }
+
+.audio-gate-inner {
+  width: min(520px, 100%);
+  padding: 46px 34px 40px;
+  border: 1px solid rgba(182, 211, 193, 0.28);
+  background: rgba(4, 24, 16, 0.82);
+  text-align: center;
+}
+
+.audio-gate h2 {
+  margin: 16px 0 18px;
+  color: #f0ead8;
+  font-family: "Noto Serif SC", "Songti SC", STSong, serif;
+  font-size: clamp(34px, 6vw, 54px);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
+.audio-gate-copy {
+  margin: 0 auto 28px;
+  max-width: 32em;
+  color: #b9cbbf;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.audio-gate-start {
+  min-width: 180px;
+  padding: 13px 24px;
+  border: 1px solid #c2a25f;
+  background: #0d3f2b;
+  color: #f3e7c6;
+  font: inherit;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+}
+
+.audio-gate-start:hover { background: #176b46; }
+
+.audio-gate-start:focus-visible {
+  outline: 2px solid #e8d49f;
+  outline-offset: 4px;
+}
+
+.audio-gate-error {
+  margin: 18px auto 0;
+  color: #e3a08c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 680px) {
+  .audio-gate { padding: 16px; }
+  .audio-gate-inner { padding: 36px 22px 30px; }
+  .audio-gate h2 { font-size: 34px; }
+  .audio-gate-copy { font-size: 13px; }
+}
